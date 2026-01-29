@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yay! 💕</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .success-container {
+            text-align: center;
+            padding: 30px;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 30px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            max-width: 500px;
+            width: 90%;
+            max-height: 85vh;  /* Increased from 75vh */
+            display: flex;
+            flex-direction: column;
+            justify-content: space-around;  /* Changed from space-between */
+            animation: fadeIn 1s ease;
+            overflow-y: auto;  /* Allow scrolling if needed */
+        }
+        
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: scale(0.8);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+        
+        .success-title {
+            font-size: 2rem;  /* Reduced from 2.2rem */
+            color: #e74c3c;
+            margin-bottom: 5px;
+            font-weight: bold;
+            font-family: 'Pacifico', cursive;
+            flex-shrink: 0;
+        }
+        
+        .success-message {
+            font-size: 1rem;  /* Reduced from 1.1rem */
+            color: #333;
+            line-height: 1.5;  /* Reduced from 1.6 */
+            margin: 8px 0;
+            font-family: 'Dancing Script', cursive;
+            flex-shrink: 0;
+        }
+        
+        .celebration-gif {
+            width: 160px;  /* Reduced from 200px */
+            max-width: 100%;
+            max-height: 200px;  /* Reduced from 250px */
+            object-fit: contain;
+            border-radius: 20px;
+            margin: 8px auto;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+        
+        .hearts {
+            font-size: 1.6rem;  /* Reduced from 2rem */
+            animation: float 3s ease-in-out infinite;
+            flex-shrink: 0;
+            margin: 5px 0;
+        }
+        
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-15px);
+            }
+        }
+
+        .gif-wrapper {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 8px 0;
+        }
+        
+        /* Responsive design */
+        @media (max-width: 600px) {
+            .success-container {
+                max-height: 90vh;
+                padding: 25px 20px;
+            }
+            
+            .success-title {
+                font-size: 1.7rem;
+            }
+            
+            .success-message {
+                font-size: 0.95rem;
+                line-height: 1.4;
+            }
+            
+            .celebration-gif {
+                width: 140px;
+                max-height: 180px;
+            }
+            
+            .hearts {
+                font-size: 1.4rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="success-container">
+        <h1 class="success-title">I knew you'd say yes! 🎉</h1>
+        
+        <div class="hearts">💕 💖 💝</div>
+        
+        <div class="gif-wrapper">
+            <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExYzBmZzlxYXZsZjR1ZHg0ZWt4dDZpYW0ycGR0YzNhbnoyNG8yaTJ6eSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/G96zgIcQn1L2xpmdxi/giphy.gif" alt="celebration" class="celebration-gif">
+        </div>
+        
+        <p class="success-message">
+            The date is set! ❤️<br>
+            Thank you for choosing this bitch-ass face as your boyfriend<br>
+            Can't wait to celebrate Valentine's Day with you! 🌹<br>
+            I love you so much! 💕
+        </p>
+        
+        <div class="hearts">💘 💞 💌</div>
+    </div>
+</body>
+</html>
